@@ -106,11 +106,11 @@ const clienteController = {
             const clienteSelecionado = await clienteModel.selecionarClientesId(id);
             console.log(clienteSelecionado);
 
-            if(produtoSelecionado.length === 0) {
+            if(clienteSelecionado.length === 0) {
                 throw new Error('Registro não localizado');
             }else{
 
-                const resultado = await produtoModel.deleteProduto(id);
+                const resultado = await clienteModel.deleteClientes(id);
                 if(resultado.affectedRows === 1) {
                  res.status(200).json({ message: 'Produto excluido com sucesso.', data: resultado});
 
