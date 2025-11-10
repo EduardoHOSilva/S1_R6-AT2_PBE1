@@ -103,7 +103,7 @@ const clienteController = {
 
             }
 
-            const clienteSelecionado = await clienteModel.selecionarClientesId(id);
+            const clienteSelecionado = await clienteModel.selecionarClientesId(id); 
             console.log(clienteSelecionado);
 
             if(clienteSelecionado.length === 0) {
@@ -112,7 +112,7 @@ const clienteController = {
 
                 const resultado = await clienteModel.deleteClientes(id);
                 if(resultado.affectedRows === 1) {
-                 res.status(200).json({ message: 'Produto excluido com sucesso.', data: resultado});
+                 res.status(200).json({ message: 'Cliente excluido com sucesso.', data: resultado});
 
                 }else{
 

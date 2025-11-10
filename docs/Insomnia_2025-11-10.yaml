@@ -150,7 +150,7 @@ collection:
         meta:
           id: req_7b016bc123b641afb0baf441087325a5
           created: 1761583788025
-          modified: 1762195536689
+          modified: 1762774558215
           isPrivate: false
           description: ""
           sortKey: -1761588358347
@@ -158,7 +158,7 @@ collection:
         parameters:
           - id: pair_b84810a7d43745edb4d7912b4d5c4456
             name: idCliente
-            value: ""
+            value: "1"
             description: ""
             disabled: false
         headers:
@@ -253,12 +253,12 @@ collection:
             send: true
             store: true
           rebuildPath: true
-      - url: localhost:8081/produtos/5
+      - url: localhost:8081/clientes/1
         name: Delete
         meta:
           id: req_a1470ad7c2a1417dba1f3ee773f4cc23
           created: 1762194834932
-          modified: 1762194838168
+          modified: 1762774613556
           isPrivate: false
           description: ""
           sortKey: -1761588711604.75
